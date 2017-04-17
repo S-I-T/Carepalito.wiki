@@ -1,5 +1,3 @@
-# Cambio de palabra clave
-
 Para cambiar la palabra clave de Carepalito (la palabra que lo despierta y lo deja escuchando comandos), debes seguir los siguientes pasos:
 
 0. Desde tu computador o Raspberry Pi, con el micrófono conectado (de preferencia el mismo que utiliza tu Carepalito), abre tu navegador (recomendamos Chromium/Chrome/Firefox) y anda a [snowboy](https://snowboy.kitt.ai)
