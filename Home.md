@@ -1,1 +1,1 @@
-Welcome to the Carepalito wiki!
+Bienvenid@s a la wiki de **Carepalito**!
